@@ -1288,7 +1288,7 @@ void main() async {
     expect(canvas.getSaveCount(), equals(1));
   });
 
-  test('RestoreToCount count greater than current [getSaveCount], nothing would happend', () async {
+  test('RestoreToCount count greater than current [getSaveCount], nothing would happened', () async {
     final recorder = PictureRecorder();
     final canvas = Canvas(recorder);
     canvas.save();
