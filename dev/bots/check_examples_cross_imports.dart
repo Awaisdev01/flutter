@@ -1111,7 +1111,7 @@ final class _CupertinoApiExampleLibrary extends _ExamplesLibrary {
     // not allowed to import Material, the actual samples have been relocated to
     // `packages/cupertino_ui`, where their cross imports will be addressed
     // separately.  The existing samples in `packages/flutter/examples/api` are
-    // the now defunct orginal samples.  For the purpose of the checker, allow
+    // the now defunct original samples.  For the purpose of the checker, allow
     // all imports.
     return true;
   }
@@ -1134,7 +1134,7 @@ final class _MaterialApiExampleLibrary extends _ExamplesLibrary {
     // allowed to import Cupertino, the actual samples have been relocated to
     // `packages/material_ui`, where their cross imports will be addressed
     // separately. The existing samples in `packages/flutter/examples/api` are
-    // the now defunct orginal samples. For the purpose of the checker, allow
+    // the now defunct original samples. For the purpose of the checker, allow
     // all imports.
     return true;
   }
