@@ -1549,7 +1549,7 @@ public class FlutterView extends FrameLayout
           }
         }
 
-        // Checks if enabled spell checker is the one that is suppported by Gboard, which is
+        // Checks if enabled spell checker is the one that is supported by Gboard, which is
         // the one Flutter supports by default.
         isNativeSpellCheckServiceDefined =
             textServicesManager.isSpellCheckerEnabled() && gboardSpellCheckerEnabled;

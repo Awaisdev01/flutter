@@ -15,7 +15,7 @@ import 'package:widget_preview_scaffold/src/widget_preview_rendering.dart';
 import 'utils/widget_preview_scaffold_test_utils.dart';
 
 // Applies localization theming allowing for direct comparison of `themeData` against the theme
-// data retreived from the tree.
+// data retrieved from the tree.
 ThemeData localizeThemeData(ThemeData themeData) {
   return ThemeData.localize(
     themeData,
@@ -23,7 +23,7 @@ ThemeData localizeThemeData(ThemeData themeData) {
   );
 }
 
-// Resolves `themeData` so it can be directly compared against the theme data retreived from the
+// Resolves `themeData` so it can be directly compared against the theme data retrieved from the
 // tree.
 CupertinoThemeData resolveCupertinoThemeData(
   BuildContext context,
